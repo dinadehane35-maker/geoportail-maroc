@@ -236,8 +236,14 @@ Projet pédagogique - Libre d'utilisation pour l'apprentissage
 
 ## 👨‍💻 Auteur
 
-Développé pour le module WebMapping - PR. TARIK CHAFIQ
-FACULTÉ DES SCIENCES BEN M'SIK - Université Hassan II de Casablanca
+**Dina Dehane**
+
+Développé pour le module WebMapping  
+Enseignant : PR. TARIK CHAFIQ  
+FACULTÉ DES SCIENCES BEN M'SIK  
+Université Hassan II de Casablanca  
+
+📅 Février 2026
 
 ## 📞 Support
 
