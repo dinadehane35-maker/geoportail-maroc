@@ -1,0 +1,245 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Tanger-Tétouan-Al Hoceïma",
+        "code": "MA-01",
+        "capitale": "Tanger",
+        "superficie": "15090 km²",
+        "population": "3556729"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-6.0, 36.0],
+          [-4.5, 36.0],
+          [-4.5, 34.5],
+          [-6.0, 34.5],
+          [-6.0, 36.0]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "L'Oriental",
+        "code": "MA-02",
+        "capitale": "Oujda",
+        "superficie": "90127 km²",
+        "population": "2314346"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-3.0, 35.0],
+          [-1.0, 35.0],
+          [-1.0, 32.0],
+          [-3.0, 32.0],
+          [-3.0, 35.0]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Fès-Meknès",
+        "code": "MA-03",
+        "capitale": "Fès",
+        "superficie": "40075 km²",
+        "population": "4236892"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-6.0, 35.0],
+          [-4.0, 35.0],
+          [-4.0, 33.0],
+          [-6.0, 33.0],
+          [-6.0, 35.0]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Rabat-Salé-Kénitra",
+        "code": "MA-04",
+        "capitale": "Rabat",
+        "superficie": "18385 km²",
+        "population": "4580866"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-7.0, 35.0],
+          [-6.0, 35.0],
+          [-6.0, 33.5],
+          [-7.0, 33.5],
+          [-7.0, 35.0]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Béni Mellal-Khénifra",
+        "code": "MA-05",
+        "capitale": "Béni Mellal",
+        "superficie": "28374 km²",
+        "population": "2520776"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-7.0, 33.5],
+          [-5.5, 33.5],
+          [-5.5, 31.5],
+          [-7.0, 31.5],
+          [-7.0, 33.5]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Casablanca-Settat",
+        "code": "MA-06",
+        "capitale": "Casablanca",
+        "superficie": "20166 km²",
+        "population": "6861739"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-8.5, 34.0],
+          [-7.0, 34.0],
+          [-7.0, 32.5],
+          [-8.5, 32.5],
+          [-8.5, 34.0]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Marrakech-Safi",
+        "code": "MA-07",
+        "capitale": "Marrakech",
+        "superficie": "39167 km²",
+        "population": "4520569"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-9.5, 32.5],
+          [-7.5, 32.5],
+          [-7.5, 30.5],
+          [-9.5, 30.5],
+          [-9.5, 32.5]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Drâa-Tafilalet",
+        "code": "MA-08",
+        "capitale": "Errachidia",
+        "superficie": "88836 km²",
+        "population": "1635008"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-7.0, 32.5],
+          [-4.0, 32.5],
+          [-4.0, 29.0],
+          [-7.0, 29.0],
+          [-7.0, 32.5]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Souss-Massa",
+        "code": "MA-09",
+        "capitale": "Agadir",
+        "superficie": "53789 km²",
+        "population": "2676847"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-10.0, 31.0],
+          [-8.0, 31.0],
+          [-8.0, 29.0],
+          [-10.0, 29.0],
+          [-10.0, 31.0]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Guelmim-Oued Noun",
+        "code": "MA-10",
+        "capitale": "Guelmim",
+        "superficie": "46108 km²",
+        "population": "433757"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-11.0, 29.5],
+          [-9.0, 29.5],
+          [-9.0, 27.5],
+          [-11.0, 27.5],
+          [-11.0, 29.5]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Laâyoune-Sakia El Hamra",
+        "code": "MA-11",
+        "capitale": "Laâyoune",
+        "superficie": "139480 km²",
+        "population": "367758"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-14.0, 28.0],
+          [-11.0, 28.0],
+          [-11.0, 25.0],
+          [-14.0, 25.0],
+          [-14.0, 28.0]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Dakhla-Oued Ed-Dahab",
+        "code": "MA-12",
+        "capitale": "Dakhla",
+        "superficie": "50880 km²",
+        "population": "142955"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-16.0, 24.0],
+          [-14.0, 24.0],
+          [-14.0, 20.5],
+          [-16.0, 20.5],
+          [-16.0, 24.0]
+        ]]
+      }
+    }
+  ]
+}

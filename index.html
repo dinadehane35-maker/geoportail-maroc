@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Géoportail Maroc - Application Web SIG</title>
+    
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    
+    <!-- Leaflet Draw CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.draw/1.0.4/leaflet.draw.css" />
+    
+    <!-- Leaflet Measure CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet-measure@3.1.0/dist/leaflet-measure.css" />
+    
+    <!-- Font Awesome pour les icônes -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    
+    <!-- Notre CSS personnalisé -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- En-tête de l'application -->
+    <header>
+        <div class="header-content">
+            <h1><i class="fas fa-map-marked-alt"></i> Géoportail Maroc</h1>
+            <p>Application Web SIG - Leaflet & GeoServer</p>
+        </div>
+    </header>
+
+    <!-- Conteneur principal -->
+    <div class="main-container">
+        <!-- Panneau latéral -->
+        <aside class="sidebar">
+            <div class="sidebar-section">
+                <h3><i class="fas fa-layer-group"></i> Gestion des Couches</h3>
+                <div class="layer-controls">
+                    <div class="layer-item">
+                        <label>
+                            <input type="checkbox" id="osmLayer" checked>
+                            <span>OpenStreetMap</span>
+                        </label>
+                    </div>
+                    <div class="layer-item">
+                        <label>
+                            <input type="checkbox" id="esriLayer">
+                            <span>ESRI World Imagery</span>
+                        </label>
+                    </div>
+                    <div class="layer-item">
+                        <label>
+                            <input type="checkbox" id="wmsLayer">
+                            <span>Couche WMS (GeoServer)</span>
+                        </label>
+                    </div>
+                    <div class="layer-item">
+                        <label>
+                            <input type="checkbox" id="geojsonLayer">
+                            <span>Couche GeoJSON Locale</span>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="sidebar-section">
+                <h3><i class="fas fa-tools"></i> Outils SIG</h3>
+                <div class="tool-buttons">
+                    <button id="measureDistance" class="tool-btn">
+                        <i class="fas fa-ruler"></i> Mesurer Distance
+                    </button>
+                    <button id="measureArea" class="tool-btn">
+                        <i class="fas fa-draw-polygon"></i> Mesurer Surface
+                    </button>
+                    <button id="drawPoint" class="tool-btn">
+                        <i class="fas fa-map-pin"></i> Ajouter Point
+                    </button>
+                    <button id="drawLine" class="tool-btn">
+                        <i class="fas fa-route"></i> Dessiner Ligne
+                    </button>
+                    <button id="drawPolygon" class="tool-btn">
+                        <i class="fas fa-draw-polygon"></i> Dessiner Polygone
+                    </button>
+                    <button id="clearDrawings" class="tool-btn danger">
+                        <i class="fas fa-trash"></i> Effacer Dessins
+                    </button>
+                </div>
+            </div>
+
+            <div class="sidebar-section">
+                <h3><i class="fas fa-file-export"></i> Export</h3>
+                <button id="exportPDF" class="tool-btn primary">
+                    <i class="fas fa-file-pdf"></i> Exporter en PDF
+                </button>
+            </div>
+
+            <div class="sidebar-section legend-section">
+                <h3><i class="fas fa-list"></i> Légende</h3>
+                <div id="legendContent" class="legend-content">
+                    <div class="legend-item">
+                        <span class="legend-symbol" style="background: #3388ff;"></span>
+                        <span>Zones d'intérêt</span>
+                    </div>
+                    <div class="legend-item">
+                        <span class="legend-symbol" style="background: #ff0000;"></span>
+                        <span>Points importants</span>
+                    </div>
+                    <div class="legend-item">
+                        <span class="legend-symbol line" style="background: #00ff00;"></span>
+                        <span>Routes principales</span>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Conteneur de la carte -->
+        <main class="map-container">
+            <div id="map"></div>
+            
+            <!-- Échelle de la carte -->
+            <div class="map-info">
+                <div id="scaleInfo">Échelle: 1:100000</div>
+                <div id="coordinatesInfo">Lat: 0.0000, Lng: 0.0000</div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Pied de page -->
+    <footer>
+        <p>&copy; 2026 Géoportail Maroc | Développé avec Leaflet & GeoServer | 
+           <span id="currentDate"></span>
+        </p>
+    </footer>
+
+    <!-- Leaflet JS -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    
+    <!-- Leaflet Draw JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.draw/1.0.4/leaflet.draw.js"></script>
+    
+    <!-- Leaflet Measure JS -->
+    <script src="https://cdn.jsdelivr.net/npm/leaflet-measure@3.1.0/dist/leaflet-measure.min.js"></script>
+    
+    <!-- jsPDF pour l'export PDF -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    
+    <!-- Notre script JavaScript -->
+    <script src="app.js"></script>
+</body>
+</html>
