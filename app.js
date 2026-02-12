@@ -26,8 +26,8 @@ const esriLayer = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/servi
 // ==========================================
 
 // IMPORTANT: Remplacez cette URL par votre propre serveur GeoServer
-// Format: 'http://localhost:8080/geoserver/workspace/wms'
-const wmsLayer = L.tileLayer.wms('http://localhost:8080/geoserver/wms', {
+// Format: 'http://localhost:9081/geoserver/workspace/wms'
+const wmsLayer = L.tileLayer.wms('http://localhost:9081/geoserver/wms', {
     layers: 'maroc:regions',  // Remplacez par votre couche
     format: 'image/png',
     transparent: true,
